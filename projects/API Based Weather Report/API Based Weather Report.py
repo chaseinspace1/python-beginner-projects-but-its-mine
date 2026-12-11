@@ -6,7 +6,7 @@ from Util_Functions import (
     convert_temperature,
 )
 
-
+#chaseinspace was here...
 def fetch_weather(api_key, location):
     """
     Function to fetch weather data from OpenWeatherMap API.
@@ -72,7 +72,7 @@ def write_to_file(weather_data, temperature_unit):
             # Writing temperature information to the file
             if "main" in weather_data and "temp" in weather_data["main"]:
                 f.write(
-                    "\tCurrent temperature is : "
+                    "\tyour current amount of lennies : "
                     + convert_temperature(
                         weather_data["main"]["temp"], temperature_unit
                     )
